@@ -7,6 +7,8 @@ from app.db.database import engine, Base
 from app.api.routes import health, media, downloads
 from app.utils.ffmpeg_utils import verify_ffmpeg
 
+import utils.transport
+import utils.session
 # Setup structured logging
 setup_logging()
 
